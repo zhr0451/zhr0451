@@ -27,14 +27,23 @@ I've been working as a sysadmin since 2024. I mainly handle tech support, contai
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-111820?style=flat-square&logo=ubuntu&logoColor=E95420)
 ![Red Hat](https://img.shields.io/badge/Red_Hat-111820?style=flat-square&logo=redhat&logoColor=EE0000)
+![Alt Linux](https://img.shields.io/badge/Alt_Linux-111820?style=flat-square&logo=linux&logoColor=FCC624)
 ![NGINX](https://img.shields.io/badge/NGINX-111820?style=flat-square&logo=nginx&logoColor=009639)
 ![Caddy](https://img.shields.io/badge/Caddy-111820?style=flat-square&logo=caddy&logoColor=1F88C0)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-111820?style=flat-square)
+
+### Windows and infrastructure
+
+![Windows Server](https://img.shields.io/badge/Windows_Server-111820?style=flat-square)
+![Active Directory](https://img.shields.io/badge/Active_Directory-111820?style=flat-square)
+![Virtualisation](https://img.shields.io/badge/Virtualisation-111820?style=flat-square)
 
 ### Automation and delivery
 
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-111820?style=flat-square&logo=gitlab&logoColor=FC6D26)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111820?style=flat-square&logo=githubactions&logoColor=2088FF)
 ![Bash](https://img.shields.io/badge/Bash-111820?style=flat-square&logo=gnubash&logoColor=4EAA25)
+![PowerShell](https://img.shields.io/badge/PowerShell-111820?style=flat-square)
 
 ### Containers
 
