@@ -27,6 +27,7 @@ I've been working as a sysadmin since 2024. I mainly handle tech support, contai
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-111820?style=flat-square&logo=ubuntu&logoColor=E95420)
 ![Red Hat](https://img.shields.io/badge/Red_Hat-111820?style=flat-square&logo=redhat&logoColor=EE0000)
+![Debian](https://img.shields.io/badge/Debian-111820?style=flat-square&logo=debian&logoColor=A81D33)
 ![Alt Linux](https://img.shields.io/badge/Alt_Linux-111820?style=flat-square&logo=linux&logoColor=FCC624)
 ![NGINX](https://img.shields.io/badge/NGINX-111820?style=flat-square&logo=nginx&logoColor=009639)
 ![Caddy](https://img.shields.io/badge/Caddy-111820?style=flat-square&logo=caddy&logoColor=1F88C0)
